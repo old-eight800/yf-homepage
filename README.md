@@ -22,7 +22,7 @@ npm run build
 仓库地址对应站点：`https://old-eight800.github.io/yf-homepage/`
 
 1. 仓库 Settings → Pages → Source 选 **GitHub Actions**
-2. 推送到 `master`/`main` 后，工作流会自动构建并发布
+2. 推送到 `master`/`main` 后，工作流会自动构建并发
 3. 构建时会设置 `base: /yf-homepage/`，保证资源路径正确
 
 本地预览 GitHub Pages 路径效果：
