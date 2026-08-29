@@ -33,7 +33,7 @@ const zh: Messages = {
     contactUs: '联系我们',
   },
   gallery: {
-    eyebrow: '宣传图册',
+    eyebrow: '产品图册',
     title: '包装场景与产品呈现',
     desc: '从电商履约到品牌零售，以真实场景展示翊飞包装的设计与交付能力。',
     items: {
