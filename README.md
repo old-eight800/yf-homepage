@@ -21,10 +21,12 @@ npm run build
 
 1. 将本仓库连接到 [Cloudflare Pages](https://dash.cloudflare.com/)
 2. 构建设置：
-   - Framework preset: `Vite`
+   - Framework preset: `Vite`（项目已使用 Vite 6+）
    - Build command: `npm run build`
    - Build output directory: `dist`
 3. 部署完成后绑定自定义域名即可
+
+若 Cloudflare 提示 Vite 版本过低，确认 `package.json` 中 `vite` 为 `^6.0.0` 及以上后重新部署。
 
 也可在本地安装 Wrangler 后执行：
 
